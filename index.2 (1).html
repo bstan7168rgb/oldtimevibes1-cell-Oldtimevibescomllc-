@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Old-Time Vibes | Music Store & Custom Guitars</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./output.css">      <script src="https://cdn.tailwindcss.com"></script>
     <script async src="https://js.stripe.com/v3/buy-button.js"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
     <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
@@ -266,7 +266,7 @@
                     <button onclick="addToCart('Custom Build Deposit', 500.00)" class="btn-primary font-bold py-3 px-8 rounded transition">Pay Deposit ($500)</button>
                 </div>
                 <div class="md:w-1/2">
-                    <img src="https://uploads.onecompiler.io/444vq9uft/445yt2ydr/1763833868666.jpg" class="rounded-lg shadow-lg w-full h-64 object-cover" />
+                    <img src="./images/custom-build.jpg" class="rounded-lg shadow-lg w-full h-64 object-cover" />
                 </div>
             </div>
         </section>
@@ -293,8 +293,14 @@
 
         <section id="admin-page" class="page-content">
             <h2 class="text-4xl font-bold text-red-400 mb-8 border-b border-red-600 pb-4">Admin</h2>
-            <p class="text-red-400">Admin page content goes here.</p>
-        </section>
+  <div class="bg-dark-card p-6 rounded-xl border border-gray-700 max-w-2xl mx-auto"></p>
+  <label for="ai-command" class="block text-vintage-gold font-bold mb-2">AI Site Overlay Command</label>
+  <textarea id="ai-command" rows="3" class="w-full p-3 rounded bg-black text-white border border-gray-600 mb-4" placeholder="Tell the AI what to update on the storefront..."></textarea>
+  <button onclick="sendAiCommand()" class="btn-primary font-bold py-2 px-6 rounded">Execute Overlay</button>
+  <p id="ai-status" class="text-sm text-gray-400 mt-3"></p>
+
+
+    g</section>
     </main>
 
     <script>

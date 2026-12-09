@@ -1,0 +1,15 @@
+PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Old-Time Vibes LLC (DUNS: 14-219-7315). All Rights Reserved.
+Founder & Inventor: Stanley Joseph Brown
+
+1. PROPRIETARY OWNERSHIP
+All software, hardware designs, architectures, documentation, and provisional patent concepts contained within this repository are the exclusive intellectual property of Old-Time Vibes LLC. Unauthorized copying, modification, distribution, or commercial exploitation of this proprietary material is strictly prohibited without prior written consent from Old-Time Vibes LLC.
+
+2. OPEN-SOURCE ATTRIBUTION
+Portions of third-party open-source dependencies integrated into this workspace are governed by their respective licenses, including the Apache License 2.0 and Creative Commons Attribution 4.0 International (CC BY 4.0). Those licenses apply solely to the specific unmodified third-party components attributed below and do not extend to Old-Time Vibes LLC proprietary code or intellectual property.
+
+- Apache License 2.0 Components: Used under the terms of http://www.apache.org/licenses/LICENSE-2.0
+- Creative Commons Attribution 4.0 Components: Used under the terms of https://creativecommons.org/licenses/by/4.0/
+
+3. DISCLAIMER OF WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
